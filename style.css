@@ -486,3 +486,9 @@ footer {
     flex-direction: column;
   }
 }
+/* Small UI improvement: Publish button hover effect */
+button:hover {
+    filter: brightness(0.92);
+    transform: translateY(-2px);
+    transition: all 0.2s ease;
+}
