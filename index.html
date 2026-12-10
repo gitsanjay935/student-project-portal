@@ -4,42 +4,154 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Project Collaboration Portal</title>
+  <title>CollabSpace | Student Project Portal</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-<body>
-  <header>
-    <h1>Student Collaboration Portal</h1>
-    <p>Find teammates. Share ideas. Build projects.</p>
-  </header>
 
-  <main>
-    <section class="create">
-      <h2>Publish a Project</h2>
-      <form id="projectForm">
-        <input id="title" placeholder="Project title" required>
-        <input id="skills" placeholder="Required skills" required>
+<body>
+
+  <aside class="sidebar">
+    <div class="brand">✦ CollabSpace</div>
+
+    <nav>
+      <a href="#dashboard" class="nav-link active">⌂ Dashboard</a>
+      <a href="#explore" class="nav-link">◈ Explore Projects</a>
+      <a href="#publish" class="nav-link">＋ Publish Project</a>
+      <a href="#requests" class="nav-link">♧ My Requests</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <p>Build something amazing.</p>
+      <small>Student Collaboration Portal</small>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h2>Welcome to CollabSpace 👋</h2>
+        <p>Discover projects. Connect with students. Create together.</p>
+      </div>
+      <div class="profile">
+        <span class="avatar">S</span>
+        <span>Student</span>
+      </div>
+    </header>
+
+    <section id="dashboard" class="hero">
+      <div>
+        <span class="eyebrow">YOUR NEXT BIG IDEA STARTS HERE</span>
+        <h1>Find your team.<br>Build your future.</h1>
+        <p>Connect with talented students and turn your ideas into real projects.</p>
+        <a href="#explore" class="primary-btn">Explore Projects →</a>
+      </div>
+      <div class="hero-art">🚀</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>📁</span>
+        <p>Total Projects</p>
+        <h2 id="totalProjects">0</h2>
+      </div>
+
+      <div class="stat-card">
+        <span>🤝</span>
+        <p>Join Requests</p>
+        <h2 id="totalRequests">0</h2>
+      </div>
+
+      <div class="stat-card">
+        <span>⏳</span>
+        <p>Pending Requests</p>
+        <h2 id="pendingRequests">0</h2>
+      </div>
+    </section>
+
+    <section id="explore" class="content-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">DISCOVER OPPORTUNITIES</span>
+          <h2>Explore Projects</h2>
+          <p>Find a project that matches your interests and skills.</p>
+        </div>
+      </div>
+
+      <div class="search-area">
+        <input type="search" id="search"
+          placeholder="🔍 Search projects or skills...">
+
+        <select id="categoryFilter">
+          <option value="All">All Categories</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Artificial Intelligence">AI</option>
+          <option value="App Development">App Development</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div id="projectList" class="project-grid"></div>
+    </section>
+
+    <section id="publish" class="content-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">SHARE YOUR IDEA</span>
+          <h2>Publish a Project</h2>
+          <p>Looking for teammates? Post your project here.</p>
+        </div>
+      </div>
+
+      <form id="projectForm" class="project-form">
+        <label>Project Title</label>
+        <input id="title" placeholder="Enter your project name" required>
+
+        <label>Project Category</label>
+        <select id="category" required>
+          <option value="">Choose a category</option>
+          <option>Web Development</option>
+          <option>Artificial Intelligence</option>
+          <option>App Development</option>
+          <option>Other</option>
+        </select>
+
+        <label>Required Skills</label>
+        <input id="skills" placeholder="HTML, CSS, JavaScript" required>
+
+        <label>Project Description</label>
         <textarea id="description"
-          placeholder="Project description" required></textarea>
-        <button type="submit">Publish Project</button>
+          placeholder="Describe your project and what you want to build..."
+          required></textarea>
+
+        <label>Your Name</label>
+        <input id="owner" placeholder="Enter your name" required>
+
+        <button type="submit" class="primary-btn">
+          + Publish Project
+        </button>
       </form>
     </section>
 
-    <section>
-      <h2>Explore Projects</h2>
-      <input id="search" placeholder="Search by project or skill...">
-      <div id="projectList" class="projects"></div>
+    <section id="requests" class="content-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR ACTIVITY</span>
+          <h2>My Join Requests</h2>
+          <p>Track the projects you have requested to join.</p>
+        </div>
+      </div>
+
+      <div id="requestList" class="request-list"></div>
     </section>
 
-    <section>
-      <h2>My Join Requests</h2>
-      <div id="requestList"></div>
-    </section>
+    <footer>
+      <p>© 2026 CollabSpace | Built for student innovators ✦</p>
+    </footer>
+
   </main>
-
-  <footer>
-    <p>Student Project Collaboration Portal</p>
-  </footer>
 
   <script src="script.js"></script>
 </body>
