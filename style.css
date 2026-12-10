@@ -1,0 +1,99 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #253047;
+}
+
+header {
+  background: #183b70;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  margin-bottom: 12px;
+}
+
+main {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+h2 {
+  margin-bottom: 18px;
+  color: #183b70;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccd4df;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 90px;
+}
+
+button {
+  background: #2366c2;
+  color: white;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #174b91;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.project-card {
+  border: 1px solid #dce3ee;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.project-card h3 {
+  color: #183b70;
+  margin-bottom: 12px;
+}
+
+.project-card p {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #183b70;
+  color: white;
+}

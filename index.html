@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Project Collaboration Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Student Collaboration Portal</h1>
+    <p>Find teammates. Share ideas. Build projects.</p>
+  </header>
+
+  <main>
+    <section class="create">
+      <h2>Publish a Project</h2>
+      <form id="projectForm">
+        <input id="title" placeholder="Project title" required>
+        <input id="skills" placeholder="Required skills" required>
+        <textarea id="description"
+          placeholder="Project description" required></textarea>
+        <button type="submit">Publish Project</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Explore Projects</h2>
+      <input id="search" placeholder="Search by project or skill...">
+      <div id="projectList" class="projects"></div>
+    </section>
+
+    <section>
+      <h2>My Join Requests</h2>
+      <div id="requestList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Student Project Collaboration Portal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
